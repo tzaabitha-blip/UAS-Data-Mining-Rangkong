@@ -133,12 +133,3 @@ Penelitian menggunakan:
 4. Pastikan dataset tersedia pada direktori yang sesuai dengan pemanggilan file di notebook.
 5. Buka file `konsentrasiragkong.ipynb` menggunakan Jupyter Notebook.
 6. Jalankan seluruh cell secara berurutan dari awal hingga akhir.
-
-## Penulis
-
-Ananda Tzabitha Jufri  
-Universitas Negeri Makassar  
-Fakultas Teknik  
-Jurusan Teknik Informatika dan Komputer
-
-Ujian Akhir Semester Data Mining
