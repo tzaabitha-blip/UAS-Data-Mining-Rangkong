@@ -184,6 +184,3 @@ Beberapa keterbatasan dalam penelitian ini meliputi:
 5. Penelitian berfokus pada catatan kemunculan rangkong dan belum menggambarkan kepadatan populasi sebenarnya.
 
 Penelitian selanjutnya dapat mempertimbangkan metode pengendalian bias spasial, penggunaan pendekatan jarak geografis yang lebih konsisten, serta analisis tambahan untuk memperdalam interpretasi pola persebaran catatan kemunculan rangkong.
-
-
-Ujian Akhir Semester Data Mining
