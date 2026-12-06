@@ -1,4 +1,4 @@
-# Perbandingan K-Means dan DBSCAN untuk Mengidentifikasi Pola Persebaran dan Konsentrasi Catatan Kemunculan Rangkong (Bucerotidae) di Indonesia
+# PERBANDINGAN K-MEANS DAN DBSCAN UNTUK MENGIDENTIFIKASI POLA PERSEBARAN DAN KONSENTRASI CATATAN KEMUNCULAN BURUNG RANGKONG DI INDONESIA
 
 Repositori ini berisi dataset dan notebook penelitian yang membandingkan kinerja algoritma K-Means dan Density-Based Spatial Clustering of Applications with Noise (DBSCAN) dalam mengidentifikasi pola persebaran dan konsentrasi catatan kemunculan burung rangkong (Bucerotidae) di Indonesia. Penelitian juga menerapkan pendekatan Hybrid DBSCAN–K-Means untuk mengetahui apakah pengeluaran titik noise sebelum penerapan K-Means dapat menghasilkan cluster yang lebih kompak.
 
